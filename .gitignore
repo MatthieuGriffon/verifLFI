@@ -1,0 +1,18 @@
+# Python
+back/venv/
+back/__pycache__/
+back/**/__pycache__/
+back/.env
+*.pyc
+*.pyo
+
+# Node
+front/node_modules/
+front/dist/
+front/.env
+front/.env.local
+
+# Divers
+.DS_Store
+*.log
+.vscode/
